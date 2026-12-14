@@ -14,7 +14,7 @@ A [SuperBLT](https://superblt.znix.xyz/) mod for **PAYDAY 2 (64-bit)**. Whenever
 
 ## Single-Player Enforcement
 
-This mod is locked to **offline / single-player mode only** (`single_player`)[cite: 1]. The solo-only restriction is enforced directly in code and saved configuration so the aura remains inactive in online or public lobbies button for changing that setting do nothing ^^.
+This mod is locked to **offline / single-player mode only** (`single_player`)[cite: 1]. The solo-only restriction is enforced directly in code and saved configuration so the aura remains inactive in online or public lobbies button for changing that setting do nothing its juse for ragebait^^.
 
 ## Installation
 
@@ -26,7 +26,7 @@ This mod is locked to **offline / single-player mode only** (`single_player`)[ci
 ## File Structure
 
 - `mod.txt` — Mod metadata, SuperBLT hooks, and keybind registration[cite: 6].
-- `lua/core.lua` — Shared state, settings persistence, `is_allowed()` / `toggle()` logic, and solo-only lock[cite: 1].
+- `lua/core.lua` — Shared state, settings persistence, `is_allowed()` / `toggle()` logic, and solo-only lock.
 - `lua/melee_aura.lua` — Hooks `PlayerStandard:_do_melee_damage` and `PlayerStandard:_calc_melee_hit_ray` to apply area-of-effect melee hits[cite: 2].
 - `lua/ring.lua` — Hooks `GameSetup:update` to render the projected range ring around the player[cite: 4].
 - `lua/menu.lua` — Registers localization strings and **Mod Options** menu controls[cite: 3].
